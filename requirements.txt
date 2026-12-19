@@ -1,0 +1,19 @@
+ultralytics
+opencv-python
+numpy
+pandas
+torch
+torchvision
+torchaudio
+matplotlib
+pillow
+pyyaml
+scipy
+scikit-learn
+albumentations
+tqdm
+fastapi
+uvicorn
+easyocr
+python-multipart
+# Add any other missing deps
